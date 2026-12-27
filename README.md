@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/6c407da9-57c5-4e77-9e1f-85398d583ebf
 
 The rule-based planner (left) and the full system (right). Blue: our car. Orange: where it expects the others to go.
 
-**Interactive version:** [`docs/replay.html`](docs/replay.html) lets you pause, scrub and change speed. GitHub shows only its code, so download it and open it in a browser.
+**[Open the interactive version](https://manithacks.github.io/Trajectory-Prediction-Augmented-Path-Planning-with-LQR-Optimal-Control-for-Autonomous-Navigation/replay.html)** to pause, scrub and change speed in your browser.
 
 ## Main findings
 
