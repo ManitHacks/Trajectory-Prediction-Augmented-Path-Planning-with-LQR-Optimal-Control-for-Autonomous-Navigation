@@ -8,7 +8,7 @@ A driving stack that tracks nearby cars with a **Kalman filter**, predicts their
 
 ### 3D film
 
-https://github.com/user-attachments/assets/dff21dff-8f70-4f95-b372-baa3dea64113
+https://github.com/user-attachments/assets/06c0fb25-57ec-4a51-93e4-1fad49ec4d19
 
 Our car (blue) changes lane, overtakes on both sides, crosses one junction and turns left at the next. [Full HD version](docs/media/blender_film.mp4).
 
