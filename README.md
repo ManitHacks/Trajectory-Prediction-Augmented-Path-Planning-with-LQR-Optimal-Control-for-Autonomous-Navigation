@@ -1,12 +1,26 @@
-# Trajectory prediction, planning and LQR for automated driving
+# Trajectory Prediction-Augmented Path Planning with LQR-Based Optimal Control for Autonomous Navigation
 
 A driving stack that tracks nearby cars with a **Kalman filter**, predicts their paths with an **LSTM**, plans a lane and speed around them, and steers with **LQR**. It drives in the [MetaDrive](https://github.com/metadriverse/metadrive) simulator, and the prediction part is also tested on real motorway traffic (NGSIM).
 
 **The question:** when does better prediction of other cars lead to better driving, and does combining a Kalman filter with an LSTM get us there?
 
-![The rule-based planner and the full system on the same junction road](docs/replay.png)
+## Watch it drive
 
-*The same road driven by the rule-based planner (left) and the full system (right). Blue: our car. Orange: where it expects the others to go. [Watch the replay](trajectory_lqr/results/replay.mp4).*
+### 3D film
+
+https://github.com/user-attachments/assets/dff21dff-8f70-4f95-b372-baa3dea64113
+
+Our car (blue) changes lane, overtakes on both sides, crosses one junction and turns left at the next. [Full HD version](docs/media/blender_film.mp4).
+
+The motion is recorded from the full system driving in MetaDrive, then rendered in Blender with added buildings, trees and sky. It is a showcase picked from about 100 simulated drives, with slower traffic and a higher speed limit for our car than in the tests below. It is not a test result.
+
+### Same road, two drivers
+
+https://github.com/user-attachments/assets/6c407da9-57c5-4e77-9e1f-85398d583ebf
+
+The rule-based planner (left) and the full system (right). Blue: our car. Orange: where it expects the others to go.
+
+**Interactive version:** [`docs/replay.html`](docs/replay.html) lets you pause, scrub and change speed. GitHub shows only its code, so download it and open it in a browser.
 
 ## Main findings
 
@@ -58,7 +72,7 @@ trajectory_lqr/    prediction, steering, experiments and film scripts
   results/         scores behind every table, as JSON, and the replay video
 models/            the three trained LSTMs that drove the final test
 tests/             automated tests
-docs/              results and original plan
+docs/              results, original plan, interactive replay and film
 ```
 
 ## Run it
@@ -82,6 +96,7 @@ Compare the steering methods, or make the side-by-side replay:
 ```bash
 .venv/bin/python -m trajectory_lqr.steering_test compare --roads 16
 .venv/bin/python -m trajectory_lqr.video --scenario junctions --road 2000 --out runs/replay.mp4
+.venv/bin/python -m trajectory_lqr.replay_page --scenario junctions --road 2000 --out runs/replay.html
 ```
 
 To retrain, record traffic with `trajectory_lqr.tracks`, then train with `trajectory_lqr.lstm`. New models go to `runs/trajectory_lqr`; set `TRAJECTORY_MODELS=runs/trajectory_lqr` to drive with them. For the real-traffic test, download the US-101 and I-80 parts of NGSIM and follow the steps at the top of [`ngsim.py`](trajectory_lqr/ngsim.py).
@@ -98,7 +113,8 @@ The `film_*.py` scripts replay a recorded drive as a 3D scene in Blender. The ca
 
 - **NGSIM:** U.S. Department of Transportation Federal Highway Administration (2016), Next Generation Simulation (NGSIM) Vehicle Trajectories and Supporting Data, http://doi.org/10.21949/1504477, CC BY-SA 3.0. The data itself is not included.
 - **Simulator:** [MetaDrive](https://github.com/metadriverse/metadrive).
+- **Film:** BMW from a Blender Foundation demo scene; Car Concept, a Khronos Group sample asset (CC BY 4.0); 130 by mononofu and Beetle/Fusca by soujagah on Sketchfab (CC BY 4.0); other vehicles from MetaDrive; scenery and sky from Poly Haven. Rendered in Blender.
 
 ## Licence
 
-[MIT](LICENSE). NGSIM and MetaDrive keep their own licences.
+[MIT](LICENSE) for the code. NGSIM, MetaDrive and the 3D models seen in the film keep their own licences.
