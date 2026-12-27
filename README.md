@@ -98,3 +98,7 @@ The `film_*.py` scripts replay a recorded drive as a 3D scene in Blender. The ca
 
 - **NGSIM:** U.S. Department of Transportation Federal Highway Administration (2016), Next Generation Simulation (NGSIM) Vehicle Trajectories and Supporting Data, http://doi.org/10.21949/1504477, CC BY-SA 3.0. The data itself is not included.
 - **Simulator:** [MetaDrive](https://github.com/metadriverse/metadrive).
+
+## Licence
+
+[MIT](LICENSE). NGSIM and MetaDrive keep their own licences.
