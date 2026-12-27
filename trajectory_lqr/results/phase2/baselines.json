@@ -1,0 +1,41 @@
+{
+ "kalman, straight on": {
+  "rmse": [
+   1.3,
+   6.66,
+   14.61
+  ],
+  "median": [
+   0.81,
+   4.14,
+   9.95
+  ]
+ },
+ "kalman, along the first lane": {
+  "rmse": [
+   1.1,
+   5.25,
+   11.56
+  ],
+  "median": [
+   0.54,
+   2.27,
+   5.05
+  ]
+ },
+ "kalman, along the lane really taken": {
+  "rmse": [
+   1.07,
+   4.56,
+   9.35
+  ],
+  "median": [
+   0.53,
+   2.13,
+   4.41
+  ]
+ },
+ "cars": 11106,
+ "share with several ways": 0.28,
+ "first lane is right there": 0.598
+}

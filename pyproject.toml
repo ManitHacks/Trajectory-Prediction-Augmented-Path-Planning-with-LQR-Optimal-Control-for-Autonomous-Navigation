@@ -1,0 +1,27 @@
+[project]
+name = "trajectory-prediction-lqr"
+version = "0.1.0"
+description = "Kalman filter + LSTM trajectory prediction, planning and LQR steering for automated driving"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "metadrive-simulator @ git+https://github.com/metadriverse/metadrive.git@20057ec69f622f0f2657141ec6d460a729b703d9",
+    "matplotlib",
+    "numpy",
+    "pillow",
+    "shapely",
+    "torch",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["cmdrive", "trajectory_lqr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

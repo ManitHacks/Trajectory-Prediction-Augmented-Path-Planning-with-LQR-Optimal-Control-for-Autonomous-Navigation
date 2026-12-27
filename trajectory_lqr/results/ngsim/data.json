@@ -1,0 +1,62 @@
+[
+ {
+  "recording": "us-101_0",
+  "rows": 1180598,
+  "cars": 2169,
+  "pieces": 2169,
+  "repeated_frames": 0,
+  "minutes": 15.9,
+  "mean_kmh": 41.1,
+  "jumps_over_5m": 11
+ },
+ {
+  "recording": "us-101_1",
+  "rows": 1403095,
+  "cars": 2017,
+  "pieces": 2017,
+  "repeated_frames": 0,
+  "minutes": 16.6,
+  "mean_kmh": 32.2,
+  "jumps_over_5m": 0
+ },
+ {
+  "recording": "us-101_2",
+  "rows": 1515240,
+  "cars": 1915,
+  "pieces": 1915,
+  "repeated_frames": 0,
+  "minutes": 16.6,
+  "mean_kmh": 28.2,
+  "jumps_over_5m": 1
+ },
+ {
+  "recording": "i-80_0",
+  "rows": 1262678,
+  "cars": 2052,
+  "pieces": 2052,
+  "repeated_frames": 0,
+  "minutes": 16.7,
+  "mean_kmh": 27.9,
+  "jumps_over_5m": 15
+ },
+ {
+  "recording": "i-80_1",
+  "rows": 1549918,
+  "cars": 1836,
+  "pieces": 1836,
+  "repeated_frames": 0,
+  "minutes": 16.3,
+  "mean_kmh": 20.3,
+  "jumps_over_5m": 1
+ },
+ {
+  "recording": "i-80_2",
+  "rows": 1753791,
+  "cars": 1790,
+  "pieces": 1790,
+  "repeated_frames": 0,
+  "minutes": 19.5,
+  "mean_kmh": 17.4,
+  "jumps_over_5m": 1
+ }
+]

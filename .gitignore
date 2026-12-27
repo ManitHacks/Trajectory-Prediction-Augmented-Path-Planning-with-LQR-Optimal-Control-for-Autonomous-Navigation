@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.claude/
+.env
+# generated: recordings, training sets, NGSIM downloads, 3D scenes
+runs/
+trajectory_lqr/results/film*.mp4

@@ -1,0 +1,5033 @@
+{
+ "predictor": "constant",
+ "max_kmh": 30,
+ "noise": false,
+ "summary": {
+  "drives": 200,
+  "arrived": 0.69,
+  "arrived_95ci": [
+   0.623,
+   0.75
+  ],
+  "crash": 0.195,
+  "crash_95ci": [
+   0.146,
+   0.255
+  ],
+  "hit_while_waiting": 0.06,
+  "jam": 0.115,
+  "timeout": 0.0,
+  "out_of_road": 0.0,
+  "route": 0.84,
+  "speed_kmh": 17.974,
+  "hard_brakes": 2.03,
+  "close_calls": 0.025,
+  "lane_offset_m": 0.119
+ },
+ "episodes": [
+  {
+   "scenario": "heavy",
+   "seed": 1100,
+   "seconds": 14.3,
+   "speed_kmh": 12.481651842440304,
+   "route": 0.2481558877490381,
+   "hard_brakes": 1,
+   "closest_m": 1.3078745891653019,
+   "close_calls": 0,
+   "lane_offset_m": 0.016405340563684926,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 13,
+    "their_kmh": 21,
+    "angle": 140,
+    "ahead": 4.7,
+    "left": -0.2,
+    "length": 4.9,
+    "node": "1X2_0_",
+    "before": [
+     [
+      0.7,
+      "curve"
+     ],
+     [
+      1.3,
+      "curve"
+     ],
+     [
+      2.1,
+      "curve"
+     ],
+     [
+      3.0,
+      "curve"
+     ],
+     [
+      3.7,
+      "predicted"
+     ],
+     [
+      2.9,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1104,
+   "seconds": 30.5,
+   "speed_kmh": 13.152443231176582,
+   "route": 0.3341278736966252,
+   "hard_brakes": 5,
+   "closest_m": 1.7685311596361557,
+   "close_calls": 0,
+   "lane_offset_m": 0.06796339020242037,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 0,
+    "their_kmh": 25,
+    "angle": -78,
+    "ahead": -0.3,
+    "left": 3.3,
+    "length": 4.3,
+    "node": "2O0_0_",
+    "before": [
+     [
+      0.2,
+      "leader"
+     ],
+     [
+      0.4,
+      "leader"
+     ],
+     [
+      1.0,
+      "curve"
+     ],
+     [
+      1.8,
+      "curve"
+     ],
+     [
+      2.6,
+      "curve"
+     ],
+     [
+      1.6,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1108,
+   "seconds": 110.7,
+   "speed_kmh": 13.00170073058593,
+   "route": 0.9892858500028555,
+   "hard_brakes": 7,
+   "closest_m": 0.9958990200171502,
+   "close_calls": 0,
+   "lane_offset_m": 0.06192885693846234,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1112,
+   "seconds": 9.6,
+   "speed_kmh": 17.41950516973829,
+   "route": 0.12361654296107409,
+   "hard_brakes": 1,
+   "closest_m": 3.8066931314071226,
+   "close_calls": 0,
+   "lane_offset_m": 0.011260046063006216,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 11,
+    "their_kmh": 21,
+    "angle": -86,
+    "ahead": 2.3,
+    "left": 3.4,
+    "length": 4.9,
+    "node": "1O0_0_",
+    "before": [
+     [
+      8.0,
+      "curve"
+     ],
+     [
+      7.4,
+      "curve"
+     ],
+     [
+      6.8,
+      "curve"
+     ],
+     [
+      6.3,
+      "curve"
+     ],
+     [
+      5.7,
+      "curve"
+     ],
+     [
+      2.3,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1116,
+   "seconds": 78.3,
+   "speed_kmh": 17.748490019632076,
+   "route": 0.9892540453475073,
+   "hard_brakes": 5,
+   "closest_m": 1.1102706569960277,
+   "close_calls": 0,
+   "lane_offset_m": 0.18152756228796899,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1120,
+   "seconds": 114.4,
+   "speed_kmh": 6.718359247861014,
+   "route": 0.4498654072926831,
+   "hard_brakes": 3,
+   "closest_m": 1.6930272132588664,
+   "close_calls": 0,
+   "lane_offset_m": 0.11059419311805392,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1124,
+   "seconds": 101.2,
+   "speed_kmh": 14.71768158108483,
+   "route": 0.9888307943202028,
+   "hard_brakes": 5,
+   "closest_m": 1.1231224287811417,
+   "close_calls": 0,
+   "lane_offset_m": 0.08739900256853383,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1128,
+   "seconds": 37.2,
+   "speed_kmh": 18.33370908665727,
+   "route": 0.5953485077982402,
+   "hard_brakes": 4,
+   "closest_m": 2.5688754137467473,
+   "close_calls": 0,
+   "lane_offset_m": 0.16825855225870762,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 0,
+    "their_kmh": 30,
+    "angle": 131,
+    "ahead": 4.5,
+    "left": -2.0,
+    "length": 4.6,
+    "node": "2T2_0_",
+    "before": [
+     [
+      2.1,
+      "leader"
+     ],
+     [
+      2.8,
+      "leader"
+     ],
+     [
+      3.0,
+      "predicted"
+     ],
+     [
+      2.5,
+      "predicted"
+     ],
+     [
+      2.0,
+      "predicted"
+     ],
+     [
+      0.7,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1132,
+   "seconds": 124.0,
+   "speed_kmh": 5.8737267016189945,
+   "route": 0.5373317159286511,
+   "hard_brakes": 4,
+   "closest_m": 1.0549352706755748,
+   "close_calls": 0,
+   "lane_offset_m": 0.04155575826211746,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1136,
+   "seconds": 116.6,
+   "speed_kmh": 5.382343674009114,
+   "route": 0.4487263055286121,
+   "hard_brakes": 0,
+   "closest_m": 1.7336682320464285,
+   "close_calls": 0,
+   "lane_offset_m": 0.04971594116890957,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1140,
+   "seconds": 67.1,
+   "speed_kmh": 21.04621508035152,
+   "route": 0.98771862306783,
+   "hard_brakes": 1,
+   "closest_m": 1.4997163104675866,
+   "close_calls": 0,
+   "lane_offset_m": 0.15094157204477396,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1144,
+   "seconds": 85.7,
+   "speed_kmh": 15.26143353883544,
+   "route": 0.9874109160541537,
+   "hard_brakes": 2,
+   "closest_m": 1.608830260559805,
+   "close_calls": 0,
+   "lane_offset_m": 0.14878569851121937,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1148,
+   "seconds": 99.7,
+   "speed_kmh": 13.468565235450116,
+   "route": 0.9935456089673069,
+   "hard_brakes": 9,
+   "closest_m": 0.8515332004804779,
+   "close_calls": 0,
+   "lane_offset_m": 0.14858324832640066,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1101,
+   "seconds": 124.6,
+   "speed_kmh": 7.240568432004909,
+   "route": 0.5608704097769962,
+   "hard_brakes": 2,
+   "closest_m": 1.452110758255043,
+   "close_calls": 0,
+   "lane_offset_m": 0.06249456756208235,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1105,
+   "seconds": 36.4,
+   "speed_kmh": 24.52777065411413,
+   "route": 0.9817388391311038,
+   "hard_brakes": 0,
+   "closest_m": 2.2107310047972875,
+   "close_calls": 0,
+   "lane_offset_m": 0.021977193604987327,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1109,
+   "seconds": 25.3,
+   "speed_kmh": 18.58826194149193,
+   "route": 0.5221872805669571,
+   "hard_brakes": 1,
+   "closest_m": 1.2901790690178188,
+   "close_calls": 0,
+   "lane_offset_m": 0.13913625984633898,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 6,
+    "their_kmh": 1,
+    "angle": -168,
+    "ahead": 4.5,
+    "left": 1.0,
+    "length": 4.6,
+    "node": "2T1_0_",
+    "before": [
+     [
+      4.5,
+      "curve"
+     ],
+     [
+      5.3,
+      "curve"
+     ],
+     [
+      5.8,
+      "curve"
+     ],
+     [
+      6.1,
+      "curve"
+     ],
+     [
+      6.9,
+      "curve"
+     ],
+     [
+      7.6,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1113,
+   "seconds": 52.9,
+   "speed_kmh": 17.211692634123818,
+   "route": 0.8229144696472404,
+   "hard_brakes": 2,
+   "closest_m": 1.4355370044158922,
+   "close_calls": 0,
+   "lane_offset_m": 0.10741899642892844,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": true,
+    "our_kmh": 14,
+    "their_kmh": 15,
+    "angle": 156,
+    "ahead": 4.8,
+    "left": -1.1,
+    "length": 4.9,
+    "node": "3T2_0_",
+    "before": [
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1117,
+   "seconds": 17.7,
+   "speed_kmh": 8.496345709501444,
+   "route": 0.1738624113291013,
+   "hard_brakes": 3,
+   "closest_m": 2.0677311118670056,
+   "close_calls": 0,
+   "lane_offset_m": 0.0001784556329587085,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": true,
+    "our_kmh": 14,
+    "their_kmh": 16,
+    "angle": -157,
+    "ahead": 4.4,
+    "left": 3.1,
+    "length": 5.7,
+    "node": ">>>",
+    "before": [
+     [
+      1.8,
+      "nothing clear"
+     ],
+     [
+      0.1,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1121,
+   "seconds": 54.8,
+   "speed_kmh": 12.5573765526349,
+   "route": 0.7160661878353171,
+   "hard_brakes": 3,
+   "closest_m": 0.7064265665233314,
+   "close_calls": 0,
+   "lane_offset_m": 0.21685230406543873,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": true,
+    "our_kmh": 5,
+    "their_kmh": 6,
+    "angle": -166,
+    "ahead": 5.2,
+    "left": 1.1,
+    "length": 5.7,
+    "node": "2S0_0_",
+    "before": [
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1125,
+   "seconds": 80.2,
+   "speed_kmh": 17.84537722544203,
+   "route": 0.888062807069549,
+   "hard_brakes": 2,
+   "closest_m": 0.6996904442938998,
+   "close_calls": 0,
+   "lane_offset_m": 0.05463532427407517,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 8,
+    "their_kmh": 23,
+    "angle": 103,
+    "ahead": 3.9,
+    "left": -3.5,
+    "length": 5.7,
+    "node": "3T1_0_",
+    "before": [
+     [
+      1.7,
+      "predicted"
+     ],
+     [
+      2.1,
+      "predicted"
+     ],
+     [
+      2.1,
+      "predicted"
+     ],
+     [
+      1.7,
+      "predicted"
+     ],
+     [
+      1.3,
+      "predicted"
+     ],
+     [
+      0.9,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1129,
+   "seconds": 107.0,
+   "speed_kmh": 5.410353061489312,
+   "route": 0.3460949865357205,
+   "hard_brakes": 0,
+   "closest_m": 0.7252619825507667,
+   "close_calls": 0,
+   "lane_offset_m": 0.1448299443412973,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1133,
+   "seconds": 67.2,
+   "speed_kmh": 19.055207456004435,
+   "route": 0.9905102257324417,
+   "hard_brakes": 6,
+   "closest_m": 2.0022389151294417,
+   "close_calls": 0,
+   "lane_offset_m": 0.12602270607497418,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1137,
+   "seconds": 63.3,
+   "speed_kmh": 16.63794012192843,
+   "route": 0.9823059677666628,
+   "hard_brakes": 2,
+   "closest_m": 1.3806628524605888,
+   "close_calls": 0,
+   "lane_offset_m": 0.104772676558762,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1141,
+   "seconds": 53.1,
+   "speed_kmh": 19.578223297805117,
+   "route": 0.987652147566315,
+   "hard_brakes": 1,
+   "closest_m": 1.3880930573444825,
+   "close_calls": 0,
+   "lane_offset_m": 0.02749851395907277,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1145,
+   "seconds": 55.0,
+   "speed_kmh": 19.552282402087997,
+   "route": 0.9850337842077335,
+   "hard_brakes": 1,
+   "closest_m": 0.6610704818580286,
+   "close_calls": 0,
+   "lane_offset_m": 0.1795839031979268,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1149,
+   "seconds": 98.7,
+   "speed_kmh": 15.001919780933878,
+   "route": 0.9889704891613703,
+   "hard_brakes": 0,
+   "closest_m": 1.6703296653753084,
+   "close_calls": 0,
+   "lane_offset_m": 0.04320613236682818,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1102,
+   "seconds": 54.0,
+   "speed_kmh": 19.373409743528494,
+   "route": 0.98778688626086,
+   "hard_brakes": 3,
+   "closest_m": 0.9339215266145886,
+   "close_calls": 0,
+   "lane_offset_m": 0.09877111641859683,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1106,
+   "seconds": 50.6,
+   "speed_kmh": 21.383622589963096,
+   "route": 0.986726329942218,
+   "hard_brakes": 0,
+   "closest_m": 1.0969122432053635,
+   "close_calls": 0,
+   "lane_offset_m": 0.18661322302178568,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1110,
+   "seconds": 49.8,
+   "speed_kmh": 17.697450700878047,
+   "route": 0.9921613319123405,
+   "hard_brakes": 2,
+   "closest_m": 1.8181258758411065,
+   "close_calls": 0,
+   "lane_offset_m": 0.16197018697802176,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1114,
+   "seconds": 70.9,
+   "speed_kmh": 19.533871978044985,
+   "route": 0.9882392023643404,
+   "hard_brakes": 0,
+   "closest_m": 1.1877297807257163,
+   "close_calls": 0,
+   "lane_offset_m": 0.039047332801757394,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1118,
+   "seconds": 140.5,
+   "speed_kmh": 5.979852801014204,
+   "route": 0.5278486178286015,
+   "hard_brakes": 2,
+   "closest_m": 0.838697642609636,
+   "close_calls": 0,
+   "lane_offset_m": 0.2189058804486835,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1122,
+   "seconds": 87.7,
+   "speed_kmh": 13.214344941495305,
+   "route": 0.9864925667874764,
+   "hard_brakes": 1,
+   "closest_m": 1.1174010209268483,
+   "close_calls": 0,
+   "lane_offset_m": 0.058726628889941256,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1126,
+   "seconds": 45.4,
+   "speed_kmh": 20.334182143534733,
+   "route": 0.9839421780450277,
+   "hard_brakes": 2,
+   "closest_m": 1.2856652708988996,
+   "close_calls": 0,
+   "lane_offset_m": 0.05402420831541667,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1130,
+   "seconds": 118.0,
+   "speed_kmh": 7.261895767705959,
+   "route": 0.583360068068144,
+   "hard_brakes": 1,
+   "closest_m": 1.1824889914281966,
+   "close_calls": 0,
+   "lane_offset_m": 0.047763203993856605,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1134,
+   "seconds": 45.2,
+   "speed_kmh": 24.961347637872777,
+   "route": 0.9870776942287968,
+   "hard_brakes": 1,
+   "closest_m": 0.618260750065549,
+   "close_calls": 0,
+   "lane_offset_m": 0.06086190453672831,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1138,
+   "seconds": 69.7,
+   "speed_kmh": 17.822612534595738,
+   "route": 0.9880510066758241,
+   "hard_brakes": 2,
+   "closest_m": 1.9400032834583787,
+   "close_calls": 0,
+   "lane_offset_m": 0.09971557240131308,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1142,
+   "seconds": 119.1,
+   "speed_kmh": 8.004413104088108,
+   "route": 0.6250076876553664,
+   "hard_brakes": 0,
+   "closest_m": 1.2746108606384992,
+   "close_calls": 0,
+   "lane_offset_m": 0.07602317348203133,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1146,
+   "seconds": 58.9,
+   "speed_kmh": 17.457584800563243,
+   "route": 0.9803529080334373,
+   "hard_brakes": 1,
+   "closest_m": 1.390055671003506,
+   "close_calls": 0,
+   "lane_offset_m": 0.13111988894402646,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1103,
+   "seconds": 107.2,
+   "speed_kmh": 15.892273260916468,
+   "route": 0.9912224238647638,
+   "hard_brakes": 0,
+   "closest_m": 2.5652054246159017,
+   "close_calls": 0,
+   "lane_offset_m": 0.17746416780329832,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1107,
+   "seconds": 55.7,
+   "speed_kmh": 11.101232451781405,
+   "route": 0.5832520166072322,
+   "hard_brakes": 1,
+   "closest_m": 1.0442810247420564,
+   "close_calls": 0,
+   "lane_offset_m": 0.1404883893277765,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 4,
+    "their_kmh": 5,
+    "angle": -166,
+    "ahead": 4.2,
+    "left": 2.0,
+    "length": 4.3,
+    "node": "2X2_0_",
+    "before": [
+     [
+      0.0,
+      "leader"
+     ],
+     [
+      0.0,
+      "leader"
+     ],
+     [
+      0.3,
+      "leader"
+     ],
+     [
+      1.0,
+      "leader"
+     ],
+     [
+      1.8,
+      "leader"
+     ],
+     [
+      2.5,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1111,
+   "seconds": 92.8,
+   "speed_kmh": 18.64135450695109,
+   "route": 0.9911660150954349,
+   "hard_brakes": 0,
+   "closest_m": 1.152855749757471,
+   "close_calls": 0,
+   "lane_offset_m": 0.17969411243006178,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1115,
+   "seconds": 22.4,
+   "speed_kmh": 20.97450706878278,
+   "route": 0.3739875764132829,
+   "hard_brakes": 2,
+   "closest_m": 2.1766210512119484,
+   "close_calls": 0,
+   "lane_offset_m": 0.08412862987976033,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": true,
+    "our_kmh": 0,
+    "their_kmh": 30,
+    "angle": 104,
+    "ahead": 0.7,
+    "left": -3.6,
+    "length": 4.9,
+    "node": "2X2_0_",
+    "before": [
+     [
+      6.3,
+      "predicted"
+     ],
+     [
+      5.8,
+      "predicted"
+     ],
+     [
+      4.5,
+      "predicted"
+     ],
+     [
+      2.1,
+      "predicted"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1119,
+   "seconds": 123.6,
+   "speed_kmh": 14.038036941733017,
+   "route": 0.9946235124318205,
+   "hard_brakes": 0,
+   "closest_m": 1.8739089369635038,
+   "close_calls": 0,
+   "lane_offset_m": 0.1322179414487679,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1123,
+   "seconds": 13.3,
+   "speed_kmh": 16.79776620589997,
+   "route": 0.25419850684776196,
+   "hard_brakes": 2,
+   "closest_m": 4.501257732352752,
+   "close_calls": 0,
+   "lane_offset_m": 0.044849212287736376,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 13,
+    "their_kmh": 20,
+    "angle": 89,
+    "ahead": 2.2,
+    "left": -3.7,
+    "length": 5.7,
+    "node": "1X2_0_",
+    "before": [
+     [
+      6.8,
+      "curve"
+     ],
+     [
+      6.6,
+      "predicted"
+     ],
+     [
+      5.7,
+      "predicted"
+     ],
+     [
+      4.7,
+      "predicted"
+     ],
+     [
+      3.5,
+      "predicted"
+     ],
+     [
+      0.2,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1127,
+   "seconds": 56.6,
+   "speed_kmh": 18.11852649823945,
+   "route": 0.5839580399095254,
+   "hard_brakes": 2,
+   "closest_m": 1.2603678504224272,
+   "close_calls": 0,
+   "lane_offset_m": 0.14040402725795537,
+   "jam": false,
+   "crash_details": {
+    "kind": "sideswipe",
+    "waiting": false,
+    "our_kmh": 1,
+    "their_kmh": 6,
+    "angle": -24,
+    "ahead": -2.3,
+    "left": 3.1,
+    "length": 5.7,
+    "node": "2O0_1_",
+    "before": [
+     [
+      3.1,
+      "leader"
+     ],
+     [
+      3.3,
+      "leader"
+     ],
+     [
+      3.6,
+      "predicted"
+     ],
+     [
+      3.6,
+      "leader"
+     ],
+     [
+      2.4,
+      "nothing clear"
+     ],
+     [
+      0.1,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1131,
+   "seconds": 76.7,
+   "speed_kmh": 17.357266796319163,
+   "route": 0.9915125187181032,
+   "hard_brakes": 0,
+   "closest_m": 1.5955424090429622,
+   "close_calls": 0,
+   "lane_offset_m": 0.2243540246539895,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1135,
+   "seconds": 92.5,
+   "speed_kmh": 5.731506197093642,
+   "route": 0.3566455906365696,
+   "hard_brakes": 1,
+   "closest_m": 1.4207451689847734,
+   "close_calls": 0,
+   "lane_offset_m": 0.031039730793720965,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1139,
+   "seconds": 47.4,
+   "speed_kmh": 20.504896238129948,
+   "route": 0.9828481091532433,
+   "hard_brakes": 1,
+   "closest_m": 6.160734164822912,
+   "close_calls": 0,
+   "lane_offset_m": 0.20401297465266618,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1143,
+   "seconds": 99.8,
+   "speed_kmh": 15.716043808552941,
+   "route": 0.9889090767806615,
+   "hard_brakes": 2,
+   "closest_m": 1.332156499752018,
+   "close_calls": 0,
+   "lane_offset_m": 0.22671300613632764,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "heavy",
+   "seed": 1147,
+   "seconds": 73.7,
+   "speed_kmh": 17.618937188803827,
+   "route": 0.9884888776584325,
+   "hard_brakes": 2,
+   "closest_m": 1.6494958999106295,
+   "close_calls": 0,
+   "lane_offset_m": 0.19923350716476992,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1100,
+   "seconds": 10.1,
+   "speed_kmh": 17.577289194415048,
+   "route": 0.24724575122490045,
+   "hard_brakes": 1,
+   "closest_m": 1.7401250879370256,
+   "close_calls": 0,
+   "lane_offset_m": 0.017444000757674757,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 0,
+    "their_kmh": 30,
+    "angle": 142,
+    "ahead": 4.8,
+    "left": -0.1,
+    "length": 4.6,
+    "node": "1X2_0_",
+    "before": [
+     [
+      6.3,
+      "predicted"
+     ],
+     [
+      5.3,
+      "curve"
+     ],
+     [
+      5.6,
+      "curve"
+     ],
+     [
+      6.1,
+      "curve"
+     ],
+     [
+      5.7,
+      "predicted"
+     ],
+     [
+      3.3,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1104,
+   "seconds": 62.1,
+   "speed_kmh": 19.65534915957568,
+   "route": 0.9850814957674795,
+   "hard_brakes": 3,
+   "closest_m": 1.7706216838170588,
+   "close_calls": 0,
+   "lane_offset_m": 0.1398920056539199,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1108,
+   "seconds": 67.7,
+   "speed_kmh": 21.466416636759803,
+   "route": 0.9883905350063735,
+   "hard_brakes": 1,
+   "closest_m": 1.7934489641549312,
+   "close_calls": 0,
+   "lane_offset_m": 0.12346462509574278,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1112,
+   "seconds": 9.6,
+   "speed_kmh": 17.419505091287636,
+   "route": 0.12361652877298422,
+   "hard_brakes": 1,
+   "closest_m": 3.8064121768788484,
+   "close_calls": 0,
+   "lane_offset_m": 0.011260260894140986,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 11,
+    "their_kmh": 21,
+    "angle": -86,
+    "ahead": 2.3,
+    "left": 3.4,
+    "length": 4.9,
+    "node": "1O0_0_",
+    "before": [
+     [
+      8.0,
+      "curve"
+     ],
+     [
+      7.4,
+      "curve"
+     ],
+     [
+      6.8,
+      "curve"
+     ],
+     [
+      6.3,
+      "curve"
+     ],
+     [
+      5.7,
+      "curve"
+     ],
+     [
+      2.3,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1116,
+   "seconds": 71.5,
+   "speed_kmh": 19.63160961412944,
+   "route": 0.9903813689442426,
+   "hard_brakes": 2,
+   "closest_m": 1.2237100868050443,
+   "close_calls": 0,
+   "lane_offset_m": 0.1672500471808415,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1120,
+   "seconds": 76.9,
+   "speed_kmh": 20.900265888253536,
+   "route": 0.9897377843280816,
+   "hard_brakes": 0,
+   "closest_m": 1.09844830072789,
+   "close_calls": 0,
+   "lane_offset_m": 0.11446174810649791,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1124,
+   "seconds": 69.4,
+   "speed_kmh": 21.569660473302378,
+   "route": 0.9893402798741314,
+   "hard_brakes": 1,
+   "closest_m": 1.8053356126114113,
+   "close_calls": 0,
+   "lane_offset_m": 0.06394065085115785,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1128,
+   "seconds": 45.7,
+   "speed_kmh": 25.688968944726568,
+   "route": 0.9840367821740188,
+   "hard_brakes": 0,
+   "closest_m": 1.5719773124350849,
+   "close_calls": 0,
+   "lane_offset_m": 0.026068651467609654,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1132,
+   "seconds": 60.2,
+   "speed_kmh": 22.679983974580527,
+   "route": 0.9881010887498108,
+   "hard_brakes": 3,
+   "closest_m": 2.2371146098792463,
+   "close_calls": 0,
+   "lane_offset_m": 0.21254037060022477,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1136,
+   "seconds": 69.5,
+   "speed_kmh": 20.033951627342468,
+   "route": 0.9890548300094145,
+   "hard_brakes": 1,
+   "closest_m": 0.6420862716954132,
+   "close_calls": 0,
+   "lane_offset_m": 0.1869109380009369,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1140,
+   "seconds": 58.3,
+   "speed_kmh": 23.80389351628652,
+   "route": 0.9897183929837895,
+   "hard_brakes": 1,
+   "closest_m": 1.723348126658857,
+   "close_calls": 0,
+   "lane_offset_m": 0.17091833719416416,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1144,
+   "seconds": 54.0,
+   "speed_kmh": 24.129317357498667,
+   "route": 0.9870058668082737,
+   "hard_brakes": 1,
+   "closest_m": 1.2240084050937619,
+   "close_calls": 0,
+   "lane_offset_m": 0.10457337476589061,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1148,
+   "seconds": 69.3,
+   "speed_kmh": 19.68594812092001,
+   "route": 0.9925138935909095,
+   "hard_brakes": 3,
+   "closest_m": 1.2240275473465456,
+   "close_calls": 0,
+   "lane_offset_m": 0.17655632521812006,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1101,
+   "seconds": 72.6,
+   "speed_kmh": 22.43577685729454,
+   "route": 0.9905534336555415,
+   "hard_brakes": 2,
+   "closest_m": 0.8812607996930413,
+   "close_calls": 0,
+   "lane_offset_m": 0.09589528664974833,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1105,
+   "seconds": 37.9,
+   "speed_kmh": 23.49448738848199,
+   "route": 0.9787811596635648,
+   "hard_brakes": 0,
+   "closest_m": 1.33599430162689,
+   "close_calls": 0,
+   "lane_offset_m": 0.02097006453154765,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1109,
+   "seconds": 41.9,
+   "speed_kmh": 22.020370554659582,
+   "route": 0.9814578228741003,
+   "hard_brakes": 1,
+   "closest_m": 1.6506873798915032,
+   "close_calls": 0,
+   "lane_offset_m": 0.14593536776700405,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1113,
+   "seconds": 48.4,
+   "speed_kmh": 23.064808204313724,
+   "route": 0.9863333954040212,
+   "hard_brakes": 1,
+   "closest_m": 0.8077427323530617,
+   "close_calls": 0,
+   "lane_offset_m": 0.05569908315060588,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1117,
+   "seconds": 46.1,
+   "speed_kmh": 20.104465673811323,
+   "route": 0.9863118790149202,
+   "hard_brakes": 1,
+   "closest_m": 4.7491424148285475,
+   "close_calls": 0,
+   "lane_offset_m": 0.15803034344099964,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1121,
+   "seconds": 50.0,
+   "speed_kmh": 19.204694783210943,
+   "route": 0.981379458794447,
+   "hard_brakes": 2,
+   "closest_m": 1.2230345694551155,
+   "close_calls": 0,
+   "lane_offset_m": 0.09304196731449588,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1125,
+   "seconds": 62.9,
+   "speed_kmh": 25.503212891022578,
+   "route": 0.9912552864649379,
+   "hard_brakes": 1,
+   "closest_m": 1.5434940067436775,
+   "close_calls": 0,
+   "lane_offset_m": 0.06610584316754604,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1129,
+   "seconds": 91.4,
+   "speed_kmh": 18.338743647374464,
+   "route": 0.9914796869598709,
+   "hard_brakes": 4,
+   "closest_m": 0.6486996917656864,
+   "close_calls": 0,
+   "lane_offset_m": 0.27370255535461285,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1133,
+   "seconds": 48.6,
+   "speed_kmh": 23.336074543668506,
+   "route": 0.8339674881444561,
+   "hard_brakes": 1,
+   "closest_m": 3.057873507436715,
+   "close_calls": 0,
+   "lane_offset_m": 0.02995516096818485,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 1,
+    "their_kmh": 16,
+    "angle": -142,
+    "ahead": 3.3,
+    "left": -1.6,
+    "length": 5.7,
+    "node": "2C0_1_",
+    "before": [
+     [
+      2.6,
+      "junction"
+     ],
+     [
+      2.1,
+      "junction"
+     ],
+     [
+      1.7,
+      "junction"
+     ],
+     [
+      1.3,
+      "junction"
+     ],
+     [
+      0.9,
+      "junction"
+     ],
+     [
+      0.5,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1137,
+   "seconds": 37.7,
+   "speed_kmh": 22.71736679609207,
+   "route": 0.8078315629297472,
+   "hard_brakes": 1,
+   "closest_m": 1.5366730711426335,
+   "close_calls": 0,
+   "lane_offset_m": 0.12299544205667796,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": true,
+    "our_kmh": 13,
+    "their_kmh": 18,
+    "angle": 104,
+    "ahead": 0.5,
+    "left": -3.4,
+    "length": 4.6,
+    "node": "3X2_0_",
+    "before": [
+     [
+      6.5,
+      "predicted"
+     ],
+     [
+      5.8,
+      "predicted"
+     ],
+     [
+      4.7,
+      "predicted"
+     ],
+     [
+      3.5,
+      "predicted"
+     ],
+     [
+      0.3,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1141,
+   "seconds": 50.6,
+   "speed_kmh": 20.500243033966747,
+   "route": 0.9855657539203001,
+   "hard_brakes": 3,
+   "closest_m": 5.32644785675539,
+   "close_calls": 0,
+   "lane_offset_m": 0.029148541871464123,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1145,
+   "seconds": 42.3,
+   "speed_kmh": 25.36663003872356,
+   "route": 0.9858632242194985,
+   "hard_brakes": 0,
+   "closest_m": 0.614054906249065,
+   "close_calls": 0,
+   "lane_offset_m": 0.06167414989657236,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1149,
+   "seconds": 75.1,
+   "speed_kmh": 20.079031789419187,
+   "route": 0.9905203450141341,
+   "hard_brakes": 1,
+   "closest_m": 1.6479632738696586,
+   "close_calls": 0,
+   "lane_offset_m": 0.2877515180877535,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1102,
+   "seconds": 59.4,
+   "speed_kmh": 17.69869479766982,
+   "route": 0.9875674167101227,
+   "hard_brakes": 0,
+   "closest_m": 1.382910037326326,
+   "close_calls": 0,
+   "lane_offset_m": 0.24582391193545552,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1106,
+   "seconds": 49.7,
+   "speed_kmh": 21.747391293591733,
+   "route": 0.9865010564044518,
+   "hard_brakes": 3,
+   "closest_m": 4.626597929176009,
+   "close_calls": 0,
+   "lane_offset_m": 0.11967833961894421,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1110,
+   "seconds": 48.6,
+   "speed_kmh": 18.11521387881065,
+   "route": 0.9908230871158644,
+   "hard_brakes": 2,
+   "closest_m": 1.753570033278237,
+   "close_calls": 0,
+   "lane_offset_m": 0.16586574605811932,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1114,
+   "seconds": 56.6,
+   "speed_kmh": 24.424791480064098,
+   "route": 0.9873234664808709,
+   "hard_brakes": 0,
+   "closest_m": 2.4364716859614575,
+   "close_calls": 0,
+   "lane_offset_m": 6.020526273875752e-07,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1118,
+   "seconds": 89.7,
+   "speed_kmh": 17.545910688030794,
+   "route": 0.989452652622871,
+   "hard_brakes": 0,
+   "closest_m": 1.0336998787779397,
+   "close_calls": 0,
+   "lane_offset_m": 0.2778871064458275,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1122,
+   "seconds": 68.3,
+   "speed_kmh": 17.00300343102642,
+   "route": 0.9850232471278573,
+   "hard_brakes": 0,
+   "closest_m": 1.5393706561170273,
+   "close_calls": 0,
+   "lane_offset_m": 0.16853723379154095,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1126,
+   "seconds": 42.8,
+   "speed_kmh": 21.280715756431956,
+   "route": 0.9860834069938708,
+   "hard_brakes": 2,
+   "closest_m": 1.0483779243412414,
+   "close_calls": 0,
+   "lane_offset_m": 0.1217857249509184,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1130,
+   "seconds": 54.1,
+   "speed_kmh": 20.381064424584306,
+   "route": 0.7333963188574427,
+   "hard_brakes": 1,
+   "closest_m": 0.8148338401303468,
+   "close_calls": 0,
+   "lane_offset_m": 0.18045744588730553,
+   "jam": false,
+   "crash_details": {
+    "kind": "sideswipe",
+    "waiting": true,
+    "our_kmh": 0,
+    "their_kmh": 9,
+    "angle": -32,
+    "ahead": 1.9,
+    "left": 2.4,
+    "length": 4.9,
+    "node": "2R0_1_",
+    "before": [
+     [
+      3.3,
+      "leader"
+     ],
+     [
+      3.3,
+      "leader"
+     ],
+     [
+      3.5,
+      "leader"
+     ],
+     [
+      3.9,
+      "predicted"
+     ],
+     [
+      0.3,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1134,
+   "seconds": 21.6,
+   "speed_kmh": 21.40931159466159,
+   "route": 0.4139475764697243,
+   "hard_brakes": 3,
+   "closest_m": 0.4721165311988118,
+   "close_calls": 1,
+   "lane_offset_m": 2.4491990054095232e-05,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 8,
+    "their_kmh": 30,
+    "angle": 141,
+    "ahead": 1.4,
+    "left": 2.8,
+    "length": 4.6,
+    "node": "2X1_0_",
+    "before": [
+     [
+      2.3,
+      "curve"
+     ],
+     [
+      2.2,
+      "curve"
+     ],
+     [
+      2.7,
+      "curve"
+     ],
+     [
+      3.5,
+      "curve"
+     ],
+     [
+      4.2,
+      "curve"
+     ],
+     [
+      4.9,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1138,
+   "seconds": 48.6,
+   "speed_kmh": 25.402952273017355,
+   "route": 0.9879697787871639,
+   "hard_brakes": 2,
+   "closest_m": 5.924060582824415,
+   "close_calls": 0,
+   "lane_offset_m": 0.08576976659674346,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1142,
+   "seconds": 80.8,
+   "speed_kmh": 19.149048466762526,
+   "route": 0.9909083608048098,
+   "hard_brakes": 0,
+   "closest_m": 1.809895736672998,
+   "close_calls": 0,
+   "lane_offset_m": 0.19609856892652988,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1146,
+   "seconds": 55.7,
+   "speed_kmh": 17.981069277254736,
+   "route": 0.9808263950450916,
+   "hard_brakes": 2,
+   "closest_m": 0.7282820819583034,
+   "close_calls": 0,
+   "lane_offset_m": 0.24775143829852023,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1103,
+   "seconds": 68.4,
+   "speed_kmh": 24.869810242838504,
+   "route": 0.9916460000119933,
+   "hard_brakes": 0,
+   "closest_m": 1.2232370219669375,
+   "close_calls": 0,
+   "lane_offset_m": 0.15099259524110378,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1107,
+   "seconds": 45.2,
+   "speed_kmh": 24.001598967959897,
+   "route": 0.9829247516956553,
+   "hard_brakes": 0,
+   "closest_m": 2.1536120354166117,
+   "close_calls": 0,
+   "lane_offset_m": 0.2342525336407125,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1111,
+   "seconds": 82.6,
+   "speed_kmh": 21.045922453444213,
+   "route": 0.9902666472380245,
+   "hard_brakes": 1,
+   "closest_m": 1.2587915192596202,
+   "close_calls": 0,
+   "lane_offset_m": 0.2136378641902761,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1115,
+   "seconds": 22.7,
+   "speed_kmh": 21.165652280194074,
+   "route": 0.3813436589714964,
+   "hard_brakes": 2,
+   "closest_m": 0.8153077024664004,
+   "close_calls": 0,
+   "lane_offset_m": 0.08412375768331172,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 19,
+    "their_kmh": 16,
+    "angle": 90,
+    "ahead": 0.6,
+    "left": -3.7,
+    "length": 5.7,
+    "node": "2X2_0_",
+    "before": [
+     [
+      5.6,
+      "predicted"
+     ],
+     [
+      5.7,
+      "predicted"
+     ],
+     [
+      5.8,
+      "predicted"
+     ],
+     [
+      5.1,
+      "predicted"
+     ],
+     [
+      2.9,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1119,
+   "seconds": 93.9,
+   "speed_kmh": 18.494413713921354,
+   "route": 0.9942110350945595,
+   "hard_brakes": 3,
+   "closest_m": 1.1497177792685918,
+   "close_calls": 0,
+   "lane_offset_m": 0.17791552208964687,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1123,
+   "seconds": 37.2,
+   "speed_kmh": 22.999557967680182,
+   "route": 0.9852632205791784,
+   "hard_brakes": 1,
+   "closest_m": 5.086158851325445,
+   "close_calls": 0,
+   "lane_offset_m": 0.14719338411015095,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1127,
+   "seconds": 112.7,
+   "speed_kmh": 15.80446685677392,
+   "route": 0.9925765045027353,
+   "hard_brakes": 3,
+   "closest_m": 1.2683320486186287,
+   "close_calls": 0,
+   "lane_offset_m": 0.09305870303467959,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1131,
+   "seconds": 57.1,
+   "speed_kmh": 23.214495591531236,
+   "route": 0.9900469757075794,
+   "hard_brakes": 1,
+   "closest_m": 1.2240061121689292,
+   "close_calls": 0,
+   "lane_offset_m": 0.1310057586073161,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1135,
+   "seconds": 78.9,
+   "speed_kmh": 18.6396892777732,
+   "route": 0.9901938226000978,
+   "hard_brakes": 3,
+   "closest_m": 1.2241349261763148,
+   "close_calls": 0,
+   "lane_offset_m": 0.11578404861368712,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1139,
+   "seconds": 35.7,
+   "speed_kmh": 27.47802674004406,
+   "route": 0.9831282933294685,
+   "hard_brakes": 0,
+   "closest_m": 7.513058512259747,
+   "close_calls": 0,
+   "lane_offset_m": 0.024609331346582455,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1143,
+   "seconds": 83.3,
+   "speed_kmh": 18.884959093117587,
+   "route": 0.988248207674773,
+   "hard_brakes": 2,
+   "closest_m": 1.2697584733252816,
+   "close_calls": 0,
+   "lane_offset_m": 0.14620796806781222,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "accidents",
+   "seed": 1147,
+   "seconds": 53.6,
+   "speed_kmh": 23.415395878003913,
+   "route": 0.9892012339492563,
+   "hard_brakes": 1,
+   "closest_m": 1.5496627485748324,
+   "close_calls": 0,
+   "lane_offset_m": 0.08074429093631642,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1100,
+   "seconds": 37.4,
+   "speed_kmh": 18.575430073324153,
+   "route": 0.9805857995620334,
+   "hard_brakes": 2,
+   "closest_m": 1.5707526063263868,
+   "close_calls": 0,
+   "lane_offset_m": 0.15082006476203322,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1104,
+   "seconds": 59.4,
+   "speed_kmh": 19.82393045220845,
+   "route": 0.9869361249623475,
+   "hard_brakes": 1,
+   "closest_m": 3.2959912716231656,
+   "close_calls": 0,
+   "lane_offset_m": 0.2529941832891732,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1108,
+   "seconds": 69.4,
+   "speed_kmh": 19.998177197636217,
+   "route": 0.9901755417125501,
+   "hard_brakes": 0,
+   "closest_m": 1.3009161749242653,
+   "close_calls": 0,
+   "lane_offset_m": 0.11986464937039507,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1112,
+   "seconds": 76.8,
+   "speed_kmh": 17.448606044571445,
+   "route": 0.9906145384122043,
+   "hard_brakes": 2,
+   "closest_m": 1.601689059144596,
+   "close_calls": 0,
+   "lane_offset_m": 0.20652147571952942,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1116,
+   "seconds": 64.8,
+   "speed_kmh": 21.709920202175432,
+   "route": 0.9876200702864152,
+   "hard_brakes": 4,
+   "closest_m": 1.9427687775051201,
+   "close_calls": 0,
+   "lane_offset_m": 0.13867821565468544,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1120,
+   "seconds": 108.4,
+   "speed_kmh": 7.690434129518343,
+   "route": 0.5068214451695923,
+   "hard_brakes": 2,
+   "closest_m": 1.2364477416289321,
+   "close_calls": 0,
+   "lane_offset_m": 0.06426515400915747,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1124,
+   "seconds": 69.2,
+   "speed_kmh": 20.07905358156406,
+   "route": 0.9875335752854928,
+   "hard_brakes": 3,
+   "closest_m": 2.002143490133329,
+   "close_calls": 0,
+   "lane_offset_m": 0.1422230143697635,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1128,
+   "seconds": 51.3,
+   "speed_kmh": 22.14186473860052,
+   "route": 0.9837145913734495,
+   "hard_brakes": 2,
+   "closest_m": 1.413153208673518,
+   "close_calls": 0,
+   "lane_offset_m": 0.14879918666911282,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1132,
+   "seconds": 102.9,
+   "speed_kmh": 7.147949136793249,
+   "route": 0.5623451705708877,
+   "hard_brakes": 3,
+   "closest_m": 2.7703701925388957,
+   "close_calls": 0,
+   "lane_offset_m": 0.8089815104970142,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1136,
+   "seconds": 143.4,
+   "speed_kmh": 5.50339776869366,
+   "route": 0.5649683909955464,
+   "hard_brakes": 0,
+   "closest_m": 1.4425169840758998,
+   "close_calls": 0,
+   "lane_offset_m": 0.040442453660428694,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1140,
+   "seconds": 52.6,
+   "speed_kmh": 22.432670620814456,
+   "route": 0.8737880305232302,
+   "hard_brakes": 1,
+   "closest_m": 3.6200720276835643,
+   "close_calls": 0,
+   "lane_offset_m": 0.23497858648351247,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 15,
+    "their_kmh": 14,
+    "angle": 90,
+    "ahead": -0.3,
+    "left": -3.2,
+    "length": 4.6,
+    "node": "3X2_0_",
+    "before": [
+     [
+      6.1,
+      "leader"
+     ],
+     [
+      6.1,
+      "leader"
+     ],
+     [
+      6.1,
+      "predicted"
+     ],
+     [
+      5.3,
+      "predicted"
+     ],
+     [
+      3.2,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1144,
+   "seconds": 67.6,
+   "speed_kmh": 19.284268825222433,
+   "route": 0.9879200433080066,
+   "hard_brakes": 2,
+   "closest_m": 2.2752430775775503,
+   "close_calls": 0,
+   "lane_offset_m": 0.042203468331323525,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1148,
+   "seconds": 64.4,
+   "speed_kmh": 19.69710713848475,
+   "route": 0.9895929570654163,
+   "hard_brakes": 4,
+   "closest_m": 2.6186775433776366,
+   "close_calls": 0,
+   "lane_offset_m": 0.16032979864643102,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1101,
+   "seconds": 93.9,
+   "speed_kmh": 16.886264024352496,
+   "route": 0.990399803996135,
+   "hard_brakes": 1,
+   "closest_m": 3.9165982009647924,
+   "close_calls": 0,
+   "lane_offset_m": 0.13549952407354,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1105,
+   "seconds": 37.1,
+   "speed_kmh": 23.37274066117029,
+   "route": 0.9807216169401449,
+   "hard_brakes": 0,
+   "closest_m": 0.7272636317011341,
+   "close_calls": 0,
+   "lane_offset_m": 0.09620414087389534,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1109,
+   "seconds": 34.2,
+   "speed_kmh": 25.470750069951684,
+   "route": 0.9810135398386207,
+   "hard_brakes": 1,
+   "closest_m": 3.4585312959070507,
+   "close_calls": 0,
+   "lane_offset_m": 0.020494247260705513,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1113,
+   "seconds": 49.8,
+   "speed_kmh": 21.219153137714617,
+   "route": 0.9858927250515399,
+   "hard_brakes": 2,
+   "closest_m": 1.653223671154284,
+   "close_calls": 0,
+   "lane_offset_m": 0.14045169873907887,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1117,
+   "seconds": 40.9,
+   "speed_kmh": 20.34422822736375,
+   "route": 0.9856069477078819,
+   "hard_brakes": 0,
+   "closest_m": 1.620253088048028,
+   "close_calls": 0,
+   "lane_offset_m": 0.12144844358551136,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1121,
+   "seconds": 51.0,
+   "speed_kmh": 18.119354757652683,
+   "route": 0.9843060363601587,
+   "hard_brakes": 1,
+   "closest_m": 1.2202483362884755,
+   "close_calls": 0,
+   "lane_offset_m": 0.08554648751758606,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1125,
+   "seconds": 65.2,
+   "speed_kmh": 24.21478206973057,
+   "route": 0.9905588564850668,
+   "hard_brakes": 0,
+   "closest_m": 1.4201701107813602,
+   "close_calls": 0,
+   "lane_offset_m": 0.06445676878699902,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1129,
+   "seconds": 54.0,
+   "speed_kmh": 17.79767059113075,
+   "route": 0.599069938048533,
+   "hard_brakes": 1,
+   "closest_m": 1.2511038320217907,
+   "close_calls": 0,
+   "lane_offset_m": 0.12585578202145667,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 15,
+    "their_kmh": 16,
+    "angle": 178,
+    "ahead": 5.1,
+    "left": 1.9,
+    "length": 5.7,
+    "node": "2C0_1_",
+    "before": [
+     [
+      0.8,
+      "junction"
+     ],
+     [
+      0.4,
+      "junction"
+     ],
+     [
+      0.0,
+      "leader"
+     ],
+     [
+      0.6,
+      "leader"
+     ],
+     [
+      1.3,
+      "predicted"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1133,
+   "seconds": 59.1,
+   "speed_kmh": 21.537852608685274,
+   "route": 0.9867235294908717,
+   "hard_brakes": 3,
+   "closest_m": 1.3722306826078738,
+   "close_calls": 0,
+   "lane_offset_m": 0.04962056762704406,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1137,
+   "seconds": 50.0,
+   "speed_kmh": 20.265084503537356,
+   "route": 0.9820835899612338,
+   "hard_brakes": 1,
+   "closest_m": 2.549108662187175,
+   "close_calls": 0,
+   "lane_offset_m": 0.1072180215691095,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1141,
+   "seconds": 49.9,
+   "speed_kmh": 19.939173013797244,
+   "route": 0.9875512631883004,
+   "hard_brakes": 3,
+   "closest_m": 1.5586640892170034,
+   "close_calls": 0,
+   "lane_offset_m": 0.08813546660279192,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1145,
+   "seconds": 43.1,
+   "speed_kmh": 19.740530256372832,
+   "route": 0.8126271857051517,
+   "hard_brakes": 2,
+   "closest_m": 0.43854018708616227,
+   "close_calls": 1,
+   "lane_offset_m": 0.050154220782964304,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": true,
+    "our_kmh": 1,
+    "their_kmh": 3,
+    "angle": -123,
+    "ahead": 2.9,
+    "left": 3.9,
+    "length": 5.7,
+    "node": "3X0_0_",
+    "before": [
+     [
+      1.2,
+      "predicted"
+     ],
+     [
+      1.6,
+      "predicted"
+     ],
+     [
+      1.5,
+      "predicted"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1149,
+   "seconds": 81.7,
+   "speed_kmh": 18.459531625173216,
+   "route": 0.9890412149870494,
+   "hard_brakes": 1,
+   "closest_m": 0.6097107647149662,
+   "close_calls": 0,
+   "lane_offset_m": 0.21192478240231027,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1102,
+   "seconds": 46.6,
+   "speed_kmh": 21.982069213786275,
+   "route": 0.9859492333886405,
+   "hard_brakes": 1,
+   "closest_m": 5.198367875808234,
+   "close_calls": 0,
+   "lane_offset_m": 0.05895802848392933,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1106,
+   "seconds": 44.3,
+   "speed_kmh": 23.392006208253317,
+   "route": 0.986412136425425,
+   "hard_brakes": 0,
+   "closest_m": 9.177579973336748,
+   "close_calls": 0,
+   "lane_offset_m": 0.06535563063473938,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1110,
+   "seconds": 43.9,
+   "speed_kmh": 15.448255364370748,
+   "route": 0.7644645527392052,
+   "hard_brakes": 3,
+   "closest_m": 0.708951252175789,
+   "close_calls": 0,
+   "lane_offset_m": 0.09406137180144765,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 2,
+    "their_kmh": 5,
+    "angle": -53,
+    "ahead": 2.8,
+    "left": 1.9,
+    "length": 4.9,
+    "node": "2T0_1_",
+    "before": [
+     [
+      1.6,
+      "curve"
+     ],
+     [
+      1.6,
+      "leader"
+     ],
+     [
+      2.2,
+      "junction"
+     ],
+     [
+      2.5,
+      "predicted"
+     ],
+     [
+      2.4,
+      "junction"
+     ],
+     [
+      2.1,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1114,
+   "seconds": 68.0,
+   "speed_kmh": 19.986999762717456,
+   "route": 0.9882408067832124,
+   "hard_brakes": 2,
+   "closest_m": 1.435966844906217,
+   "close_calls": 0,
+   "lane_offset_m": 1.097426694982192e-06,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1118,
+   "seconds": 97.4,
+   "speed_kmh": 16.14902880648769,
+   "route": 0.990305945513752,
+   "hard_brakes": 1,
+   "closest_m": 0.7153366089213917,
+   "close_calls": 0,
+   "lane_offset_m": 0.18393296963206077,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1122,
+   "seconds": 64.6,
+   "speed_kmh": 11.808090582218457,
+   "route": 0.6631876380074462,
+   "hard_brakes": 0,
+   "closest_m": 0.97441261657916,
+   "close_calls": 0,
+   "lane_offset_m": 0.14694130428924562,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": true,
+    "our_kmh": 3,
+    "their_kmh": 9,
+    "angle": -86,
+    "ahead": -0.4,
+    "left": 3.9,
+    "length": 5.7,
+    "node": "2X2_0_",
+    "before": [
+     [
+      0.1,
+      "leader"
+     ],
+     [
+      0.1,
+      "leader"
+     ],
+     [
+      0.0,
+      "leader"
+     ],
+     [
+      0.0,
+      "leader"
+     ],
+     [
+      0.0,
+      "leader"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1126,
+   "seconds": 37.2,
+   "speed_kmh": 24.246403709847222,
+   "route": 0.9810541166139223,
+   "hard_brakes": 0,
+   "closest_m": 1.0066580973055221,
+   "close_calls": 0,
+   "lane_offset_m": 0.062118141477496794,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1130,
+   "seconds": 77.6,
+   "speed_kmh": 18.892511715108807,
+   "route": 0.9886999063514366,
+   "hard_brakes": 2,
+   "closest_m": 1.0384428896647329,
+   "close_calls": 0,
+   "lane_offset_m": 0.07294161935984513,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1134,
+   "seconds": 41.2,
+   "speed_kmh": 26.127279789828577,
+   "route": 0.9852772574238783,
+   "hard_brakes": 0,
+   "closest_m": 1.4190607248344538,
+   "close_calls": 0,
+   "lane_offset_m": 0.06642669732291277,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1138,
+   "seconds": 47.1,
+   "speed_kmh": 25.665698295583002,
+   "route": 0.9875968719192078,
+   "hard_brakes": 0,
+   "closest_m": 4.529694074491485,
+   "close_calls": 0,
+   "lane_offset_m": 0.02939607460529952,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1142,
+   "seconds": 83.1,
+   "speed_kmh": 18.5163369872516,
+   "route": 0.9901539064265993,
+   "hard_brakes": 2,
+   "closest_m": 1.0044261698036068,
+   "close_calls": 0,
+   "lane_offset_m": 0.13031332877840093,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1146,
+   "seconds": 41.0,
+   "speed_kmh": 24.772797327909807,
+   "route": 0.9830294922360814,
+   "hard_brakes": 0,
+   "closest_m": 1.355771727400803,
+   "close_calls": 0,
+   "lane_offset_m": 0.10816467322714818,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1103,
+   "seconds": 72.9,
+   "speed_kmh": 23.443675035109678,
+   "route": 0.9908744648154121,
+   "hard_brakes": 1,
+   "closest_m": 1.4153497799746435,
+   "close_calls": 0,
+   "lane_offset_m": 0.08808665862188512,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1107,
+   "seconds": 27.8,
+   "speed_kmh": 21.732893695729462,
+   "route": 0.5823371443309086,
+   "hard_brakes": 1,
+   "closest_m": 1.1122339940325805,
+   "close_calls": 0,
+   "lane_offset_m": 0.1273399483363944,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 9,
+    "their_kmh": 23,
+    "angle": 98,
+    "ahead": 2.6,
+    "left": -3.7,
+    "length": 5.7,
+    "node": "2X2_0_",
+    "before": [
+     [
+      7.3,
+      "curve"
+     ],
+     [
+      6.8,
+      "curve"
+     ],
+     [
+      6.3,
+      "curve"
+     ],
+     [
+      5.9,
+      "predicted"
+     ],
+     [
+      4.9,
+      "predicted"
+     ],
+     [
+      2.4,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1111,
+   "seconds": 75.8,
+   "speed_kmh": 22.826358686121498,
+   "route": 0.9905903423424453,
+   "hard_brakes": 1,
+   "closest_m": 0.8339626791218331,
+   "close_calls": 0,
+   "lane_offset_m": 0.11828383384896644,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1115,
+   "seconds": 23.8,
+   "speed_kmh": 18.058719063207132,
+   "route": 0.37077597253673344,
+   "hard_brakes": 3,
+   "closest_m": 0.3698028763949335,
+   "close_calls": 1,
+   "lane_offset_m": 0.07064278267544578,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 1,
+    "their_kmh": 18,
+    "angle": 125,
+    "ahead": 3.1,
+    "left": 1.5,
+    "length": 4.9,
+    "node": "2X2_0_",
+    "before": [
+     [
+      1.7,
+      "curve"
+     ],
+     [
+      2.2,
+      "curve"
+     ],
+     [
+      2.9,
+      "curve"
+     ],
+     [
+      3.7,
+      "curve"
+     ],
+     [
+      4.4,
+      "predicted"
+     ],
+     [
+      3.9,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1119,
+   "seconds": 70.2,
+   "speed_kmh": 21.738372603842997,
+   "route": 0.9889807618930831,
+   "hard_brakes": 0,
+   "closest_m": 11.130770454322262,
+   "close_calls": 0,
+   "lane_offset_m": 0.13874963117337547,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1123,
+   "seconds": 37.6,
+   "speed_kmh": 21.617212045436187,
+   "route": 0.9800684678121007,
+   "hard_brakes": 1,
+   "closest_m": 0.9047929451690879,
+   "close_calls": 0,
+   "lane_offset_m": 0.07514362319032528,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1127,
+   "seconds": 36.8,
+   "speed_kmh": 25.340528239526215,
+   "route": 0.5335611234143288,
+   "hard_brakes": 2,
+   "closest_m": 1.831745238143344,
+   "close_calls": 0,
+   "lane_offset_m": 0.04373916029562237,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 13,
+    "their_kmh": 11,
+    "angle": -179,
+    "ahead": 4.5,
+    "left": -1.1,
+    "length": 4.6,
+    "node": "1C0_1_",
+    "before": [
+     [
+      3.9,
+      "junction"
+     ],
+     [
+      2.9,
+      "junction"
+     ],
+     [
+      2.0,
+      "junction"
+     ],
+     [
+      2.0,
+      "leader"
+     ],
+     [
+      2.7,
+      "predicted"
+     ],
+     [
+      1.5,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1131,
+   "seconds": 66.0,
+   "speed_kmh": 20.125103124677516,
+   "route": 0.9892990180564936,
+   "hard_brakes": 1,
+   "closest_m": 0.5923665766101771,
+   "close_calls": 0,
+   "lane_offset_m": 0.15744878939273324,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1135,
+   "seconds": 127.9,
+   "speed_kmh": 11.168260478854634,
+   "route": 0.9891402530563664,
+   "hard_brakes": 3,
+   "closest_m": 0.8011790619790733,
+   "close_calls": 0,
+   "lane_offset_m": 0.22260925325118827,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1139,
+   "seconds": 9.9,
+   "speed_kmh": 18.14207532629601,
+   "route": 0.20275457031290015,
+   "hard_brakes": 1,
+   "closest_m": 0.7423667127208957,
+   "close_calls": 0,
+   "lane_offset_m": 0.0003530690164277048,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 11,
+    "their_kmh": 29,
+    "angle": 155,
+    "ahead": 2.0,
+    "left": 2.1,
+    "length": 4.6,
+    "node": "1T1_0_",
+    "before": [
+     [
+      6.0,
+      "junction"
+     ],
+     [
+      5.1,
+      "curve"
+     ],
+     [
+      5.6,
+      "curve"
+     ],
+     [
+      6.4,
+      "curve"
+     ],
+     [
+      7.2,
+      "curve"
+     ],
+     [
+      7.7,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1143,
+   "seconds": 69.9,
+   "speed_kmh": 22.637837195778534,
+   "route": 0.989427060876843,
+   "hard_brakes": 1,
+   "closest_m": 1.5513377265485961,
+   "close_calls": 0,
+   "lane_offset_m": 0.14604638836384162,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "two_lanes",
+   "seed": 1147,
+   "seconds": 94.0,
+   "speed_kmh": 7.385498976409898,
+   "route": 0.542797789279232,
+   "hard_brakes": 0,
+   "closest_m": 5.190332103857408,
+   "close_calls": 0,
+   "lane_offset_m": 0.24480931486101884,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1100,
+   "seconds": 14.2,
+   "speed_kmh": 12.839266538669687,
+   "route": 0.11333412710596254,
+   "hard_brakes": 2,
+   "closest_m": 1.3872217272788538,
+   "close_calls": 0,
+   "lane_offset_m": 0.025179843904427998,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": false,
+    "our_kmh": 14,
+    "their_kmh": 19,
+    "angle": 132,
+    "ahead": 4.6,
+    "left": -1.2,
+    "length": 4.9,
+    "node": "1X2_0_",
+    "before": [
+     [
+      1.5,
+      "curve"
+     ],
+     [
+      2.3,
+      "curve"
+     ],
+     [
+      3.1,
+      "curve"
+     ],
+     [
+      3.7,
+      "predicted"
+     ],
+     [
+      3.2,
+      "predicted"
+     ],
+     [
+      0.7,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1104,
+   "seconds": 119.4,
+   "speed_kmh": 17.62442619698208,
+   "route": 0.9910218357385212,
+   "hard_brakes": 5,
+   "closest_m": 1.1537751056779233,
+   "close_calls": 0,
+   "lane_offset_m": 0.10947535491971981,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1108,
+   "seconds": 130.4,
+   "speed_kmh": 9.8347742547314,
+   "route": 0.5444413142960458,
+   "hard_brakes": 1,
+   "closest_m": 1.4648525158820105,
+   "close_calls": 0,
+   "lane_offset_m": 0.10402707827911703,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1112,
+   "seconds": 9.6,
+   "speed_kmh": 17.419505171460383,
+   "route": 0.08115947442824181,
+   "hard_brakes": 1,
+   "closest_m": 3.8066091344072097,
+   "close_calls": 0,
+   "lane_offset_m": 0.011260108950508108,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 11,
+    "their_kmh": 21,
+    "angle": -86,
+    "ahead": 2.3,
+    "left": 3.4,
+    "length": 4.9,
+    "node": "1O0_0_",
+    "before": [
+     [
+      8.0,
+      "curve"
+     ],
+     [
+      7.4,
+      "curve"
+     ],
+     [
+      6.8,
+      "curve"
+     ],
+     [
+      6.3,
+      "curve"
+     ],
+     [
+      5.7,
+      "curve"
+     ],
+     [
+      2.3,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1116,
+   "seconds": 29.3,
+   "speed_kmh": 21.953608617193474,
+   "route": 0.2726793244828419,
+   "hard_brakes": 2,
+   "closest_m": 1.9137255260820734,
+   "close_calls": 0,
+   "lane_offset_m": 0.00014570874158839723,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": true,
+    "our_kmh": 11,
+    "their_kmh": 7,
+    "angle": 179,
+    "ahead": 5.1,
+    "left": 1.8,
+    "length": 5.7,
+    "node": "1R0_1_",
+    "before": [
+     [
+      2.1,
+      "junction"
+     ],
+     [
+      2.5,
+      "junction"
+     ],
+     [
+      0.3,
+      "junction"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1120,
+   "seconds": 146.9,
+   "speed_kmh": 17.611437398486085,
+   "route": 0.9940718045900943,
+   "hard_brakes": 7,
+   "closest_m": 1.1594272522526143,
+   "close_calls": 0,
+   "lane_offset_m": 0.12040980279154453,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1124,
+   "seconds": 119.3,
+   "speed_kmh": 19.00763524702117,
+   "route": 0.9926775875765581,
+   "hard_brakes": 7,
+   "closest_m": 0.6887368293063625,
+   "close_calls": 0,
+   "lane_offset_m": 0.08544580322124745,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1128,
+   "seconds": 65.1,
+   "speed_kmh": 17.763753517332574,
+   "route": 0.4748798283169989,
+   "hard_brakes": 1,
+   "closest_m": 1.4018394018781715,
+   "close_calls": 0,
+   "lane_offset_m": 0.10434048719800842,
+   "jam": false,
+   "crash_details": {
+    "kind": "oncoming",
+    "waiting": true,
+    "our_kmh": 9,
+    "their_kmh": 9,
+    "angle": -168,
+    "ahead": 4.5,
+    "left": 1.9,
+    "length": 4.9,
+    "node": "3S0_0_",
+    "before": [
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "junction"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1132,
+   "seconds": 196.7,
+   "speed_kmh": 12.608110712968397,
+   "route": 0.9943441568419179,
+   "hard_brakes": 16,
+   "closest_m": 1.1676474584804004,
+   "close_calls": 0,
+   "lane_offset_m": 0.09773704688988624,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1136,
+   "seconds": 97.3,
+   "speed_kmh": 7.302035283791455,
+   "route": 0.275496099939277,
+   "hard_brakes": 0,
+   "closest_m": 1.719847243460391,
+   "close_calls": 0,
+   "lane_offset_m": 0.07615616975805865,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1140,
+   "seconds": 104.0,
+   "speed_kmh": 18.66626526466029,
+   "route": 0.7951893341041845,
+   "hard_brakes": 4,
+   "closest_m": 0.7191567562269361,
+   "close_calls": 0,
+   "lane_offset_m": 0.15869620852439584,
+   "jam": false,
+   "crash_details": {
+    "kind": "sideswipe",
+    "waiting": true,
+    "our_kmh": 1,
+    "their_kmh": 13,
+    "angle": 15,
+    "ahead": -1.1,
+    "left": -2.5,
+    "length": 4.9,
+    "node": "5r0_1_",
+    "before": [
+     [
+      2.1,
+      "leader"
+     ],
+     [
+      2.1,
+      "leader"
+     ],
+     [
+      1.6,
+      "leader"
+     ],
+     [
+      0.2,
+      "leader"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1144,
+   "seconds": 143.6,
+   "speed_kmh": 17.337629305353268,
+   "route": 0.9924125636408638,
+   "hard_brakes": 5,
+   "closest_m": 1.054813091574275,
+   "close_calls": 0,
+   "lane_offset_m": 0.06193447905638059,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1148,
+   "seconds": 183.0,
+   "speed_kmh": 16.71927501521019,
+   "route": 0.9950345456419792,
+   "hard_brakes": 6,
+   "closest_m": 1.361033450084257,
+   "close_calls": 0,
+   "lane_offset_m": 0.1370904937502439,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1101,
+   "seconds": 63.9,
+   "speed_kmh": 16.37971212620408,
+   "route": 0.3289381922134482,
+   "hard_brakes": 1,
+   "closest_m": 0.8464485394309818,
+   "close_calls": 0,
+   "lane_offset_m": 0.20214318309855603,
+   "jam": false,
+   "crash_details": {
+    "kind": "sideswipe",
+    "waiting": false,
+    "our_kmh": 0,
+    "their_kmh": 8,
+    "angle": 22,
+    "ahead": 1.2,
+    "left": -2.4,
+    "length": 4.9,
+    "node": "2R0_1_",
+    "before": [
+     [
+      2.3,
+      "leader"
+     ],
+     [
+      2.6,
+      "predicted"
+     ],
+     [
+      2.4,
+      "leader"
+     ],
+     [
+      1.7,
+      "leader"
+     ],
+     [
+      1.1,
+      "leader"
+     ],
+     [
+      0.1,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1105,
+   "seconds": 135.8,
+   "speed_kmh": 17.528821944526563,
+   "route": 0.9934897168237486,
+   "hard_brakes": 5,
+   "closest_m": 1.313701822479004,
+   "close_calls": 0,
+   "lane_offset_m": 0.07915117357303493,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1109,
+   "seconds": 71.5,
+   "speed_kmh": 22.16537176579162,
+   "route": 0.9915355869762759,
+   "hard_brakes": 2,
+   "closest_m": 2.383438179574002,
+   "close_calls": 0,
+   "lane_offset_m": 0.12633407548087786,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1113,
+   "seconds": 106.7,
+   "speed_kmh": 16.936833681286352,
+   "route": 0.9929590058949574,
+   "hard_brakes": 5,
+   "closest_m": 0.8503265156154951,
+   "close_calls": 0,
+   "lane_offset_m": 0.09827488186189726,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1117,
+   "seconds": 100.8,
+   "speed_kmh": 19.27744723772308,
+   "route": 0.9917429212652319,
+   "hard_brakes": 5,
+   "closest_m": 0.7254834491368551,
+   "close_calls": 0,
+   "lane_offset_m": 0.1305487695405071,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1121,
+   "seconds": 115.8,
+   "speed_kmh": 17.0599273591209,
+   "route": 0.9916407763570416,
+   "hard_brakes": 2,
+   "closest_m": 0.6433774553156426,
+   "close_calls": 0,
+   "lane_offset_m": 0.13557861134044172,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1125,
+   "seconds": 64.5,
+   "speed_kmh": 22.90204126505554,
+   "route": 0.6070051546689534,
+   "hard_brakes": 1,
+   "closest_m": 1.2930672832176304,
+   "close_calls": 0,
+   "lane_offset_m": 0.2374357560531715,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 15,
+    "their_kmh": 18,
+    "angle": 101,
+    "ahead": -0.5,
+    "left": -4.0,
+    "length": 5.7,
+    "node": "3T1_0_",
+    "before": [
+     [
+      6.8,
+      "leader"
+     ],
+     [
+      7.0,
+      "leader"
+     ],
+     [
+      7.2,
+      "leader"
+     ],
+     [
+      7.1,
+      "leader"
+     ],
+     [
+      6.7,
+      "nothing clear"
+     ],
+     [
+      2.6,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1129,
+   "seconds": 92.5,
+   "speed_kmh": 6.435286767095413,
+   "route": 0.2638754796312818,
+   "hard_brakes": 0,
+   "closest_m": 4.132425131838509,
+   "close_calls": 0,
+   "lane_offset_m": 0.06075326068269345,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1133,
+   "seconds": 200.6,
+   "speed_kmh": 16.008384957828223,
+   "route": 0.9956748126116427,
+   "hard_brakes": 9,
+   "closest_m": 0.712476982021994,
+   "close_calls": 0,
+   "lane_offset_m": 0.11197796891317431,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1137,
+   "seconds": 85.9,
+   "speed_kmh": 19.893070509412354,
+   "route": 0.9896421854778402,
+   "hard_brakes": 4,
+   "closest_m": 1.4944534292836789,
+   "close_calls": 0,
+   "lane_offset_m": 0.11200584268531252,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1141,
+   "seconds": 126.0,
+   "speed_kmh": 16.042900949248732,
+   "route": 0.9933038295017053,
+   "hard_brakes": 7,
+   "closest_m": 0.7828968286254816,
+   "close_calls": 0,
+   "lane_offset_m": 0.087772524191742,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1145,
+   "seconds": 101.4,
+   "speed_kmh": 19.121292846769435,
+   "route": 0.9949807582802574,
+   "hard_brakes": 4,
+   "closest_m": 0.35958285816544455,
+   "close_calls": 1,
+   "lane_offset_m": 0.10827821638464567,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1149,
+   "seconds": 172.8,
+   "speed_kmh": 10.126708897175607,
+   "route": 0.6689462345062183,
+   "hard_brakes": 4,
+   "closest_m": 1.0225039897158439,
+   "close_calls": 0,
+   "lane_offset_m": 0.03148399338998802,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1102,
+   "seconds": 81.9,
+   "speed_kmh": 21.255261207971063,
+   "route": 0.9924501628592827,
+   "hard_brakes": 2,
+   "closest_m": 1.411875247206222,
+   "close_calls": 0,
+   "lane_offset_m": 0.11634942120883736,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1106,
+   "seconds": 151.3,
+   "speed_kmh": 17.13613307845256,
+   "route": 0.9946640755378103,
+   "hard_brakes": 2,
+   "closest_m": 0.7968148009221743,
+   "close_calls": 0,
+   "lane_offset_m": 0.052669194602504715,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1110,
+   "seconds": 96.7,
+   "speed_kmh": 22.009985794550374,
+   "route": 0.9944025004039483,
+   "hard_brakes": 3,
+   "closest_m": 1.277572386406308,
+   "close_calls": 0,
+   "lane_offset_m": 0.12819696209808476,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1114,
+   "seconds": 146.4,
+   "speed_kmh": 15.913760180602866,
+   "route": 0.9913751012061394,
+   "hard_brakes": 6,
+   "closest_m": 1.4637628222106698,
+   "close_calls": 0,
+   "lane_offset_m": 0.06403492389938213,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1118,
+   "seconds": 107.6,
+   "speed_kmh": 8.497835169405425,
+   "route": 0.3723217873134659,
+   "hard_brakes": 1,
+   "closest_m": 2.3385860686188473,
+   "close_calls": 0,
+   "lane_offset_m": 0.10625577893717529,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1122,
+   "seconds": 137.8,
+   "speed_kmh": 17.71219640259257,
+   "route": 0.993085653414836,
+   "hard_brakes": 3,
+   "closest_m": 0.9828703136164969,
+   "close_calls": 0,
+   "lane_offset_m": 0.07323268051982233,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1126,
+   "seconds": 134.0,
+   "speed_kmh": 16.470166256001214,
+   "route": 0.9945151504101225,
+   "hard_brakes": 4,
+   "closest_m": 0.9369712413742435,
+   "close_calls": 0,
+   "lane_offset_m": 0.12454594282636855,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1130,
+   "seconds": 195.6,
+   "speed_kmh": 14.325328126300322,
+   "route": 0.9938847088947729,
+   "hard_brakes": 7,
+   "closest_m": 0.47384864797662285,
+   "close_calls": 1,
+   "lane_offset_m": 0.16628675521700734,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1134,
+   "seconds": 110.7,
+   "speed_kmh": 18.314048470690565,
+   "route": 0.9916243098689217,
+   "hard_brakes": 5,
+   "closest_m": 0.8251979028769219,
+   "close_calls": 0,
+   "lane_offset_m": 0.09164312971621551,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1138,
+   "seconds": 109.1,
+   "speed_kmh": 20.663784101780184,
+   "route": 0.9927948948550438,
+   "hard_brakes": 4,
+   "closest_m": 0.5238882487949126,
+   "close_calls": 0,
+   "lane_offset_m": 0.11374544364016646,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1142,
+   "seconds": 114.8,
+   "speed_kmh": 9.587142962081545,
+   "route": 0.3721590059916144,
+   "hard_brakes": 3,
+   "closest_m": 1.9198498226108576,
+   "close_calls": 0,
+   "lane_offset_m": 0.13476464290322426,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1146,
+   "seconds": 177.5,
+   "speed_kmh": 12.06451409250452,
+   "route": 0.9909596389838542,
+   "hard_brakes": 1,
+   "closest_m": 1.3905367205197545,
+   "close_calls": 0,
+   "lane_offset_m": 0.11218462293167528,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1103,
+   "seconds": 145.9,
+   "speed_kmh": 18.344143120886855,
+   "route": 0.9933412892489312,
+   "hard_brakes": 2,
+   "closest_m": 0.6159710607536515,
+   "close_calls": 0,
+   "lane_offset_m": 0.14733679569803915,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1107,
+   "seconds": 125.4,
+   "speed_kmh": 15.363865517000828,
+   "route": 0.7825099377891386,
+   "hard_brakes": 3,
+   "closest_m": 0.6760082784736987,
+   "close_calls": 0,
+   "lane_offset_m": 0.20124317898242877,
+   "jam": false,
+   "crash_details": {
+    "kind": "rear-ended",
+    "waiting": true,
+    "our_kmh": 12,
+    "their_kmh": 13,
+    "angle": 8,
+    "ahead": -4.6,
+    "left": 1.4,
+    "length": 4.6,
+    "node": "5S0_0_",
+    "before": [
+     [
+      1.9,
+      "leader"
+     ],
+     [
+      1.9,
+      "leader"
+     ],
+     [
+      1.6,
+      "leader"
+     ],
+     [
+      1.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ],
+     [
+      0.0,
+      "nothing clear"
+     ]
+    ]
+   },
+   "hit_while_waiting": true,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1111,
+   "seconds": 150.3,
+   "speed_kmh": 12.141041208877589,
+   "route": 0.7097483898095834,
+   "hard_brakes": 1,
+   "closest_m": 1.1167112194755244,
+   "close_calls": 0,
+   "lane_offset_m": 0.09469611967029466,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1115,
+   "seconds": 22.6,
+   "speed_kmh": 20.789128552326392,
+   "route": 0.1795478858002874,
+   "hard_brakes": 0,
+   "closest_m": 2.176744081689688,
+   "close_calls": 0,
+   "lane_offset_m": 0.084471834739438,
+   "jam": false,
+   "crash_details": {
+    "kind": "crossing",
+    "waiting": false,
+    "our_kmh": 10,
+    "their_kmh": 23,
+    "angle": 106,
+    "ahead": 4.1,
+    "left": -2.5,
+    "length": 5.7,
+    "node": "2X2_0_",
+    "before": [
+     [
+      6.1,
+      "predicted"
+     ],
+     [
+      4.8,
+      "predicted"
+     ],
+     [
+      3.1,
+      "predicted"
+     ],
+     [
+      1.8,
+      "predicted"
+     ],
+     [
+      0.6,
+      "predicted"
+     ],
+     [
+      0.0,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1119,
+   "seconds": 142.5,
+   "speed_kmh": 16.254073442543852,
+   "route": 0.9961692194054108,
+   "hard_brakes": 1,
+   "closest_m": 0.6138115032343512,
+   "close_calls": 0,
+   "lane_offset_m": 0.12838987406363178,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1123,
+   "seconds": 81.4,
+   "speed_kmh": 22.199972481212534,
+   "route": 0.9908447304421367,
+   "hard_brakes": 1,
+   "closest_m": 1.3839551963400392,
+   "close_calls": 0,
+   "lane_offset_m": 0.12275944753668923,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1127,
+   "seconds": 154.9,
+   "speed_kmh": 7.2306335757060145,
+   "route": 0.4148378445157507,
+   "hard_brakes": 0,
+   "closest_m": 1.266693235339397,
+   "close_calls": 0,
+   "lane_offset_m": 0.14227543722270453,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1131,
+   "seconds": 162.4,
+   "speed_kmh": 15.13275568514992,
+   "route": 0.9930453508475423,
+   "hard_brakes": 1,
+   "closest_m": 1.0647769915673662,
+   "close_calls": 0,
+   "lane_offset_m": 0.14462166424395048,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1135,
+   "seconds": 195.5,
+   "speed_kmh": 9.344541705338406,
+   "route": 0.7465109209091553,
+   "hard_brakes": 7,
+   "closest_m": 1.1993448523523664,
+   "close_calls": 0,
+   "lane_offset_m": 0.1787388192801339,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1139,
+   "seconds": 103.3,
+   "speed_kmh": 19.7276775312473,
+   "route": 0.9932028563478406,
+   "hard_brakes": 5,
+   "closest_m": 0.6573977451732698,
+   "close_calls": 0,
+   "lane_offset_m": 0.08812285291589869,
+   "jam": false,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": true,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1143,
+   "seconds": 178.1,
+   "speed_kmh": 12.838531410032937,
+   "route": 0.8793818229198971,
+   "hard_brakes": 3,
+   "closest_m": 0.7815624545650504,
+   "close_calls": 0,
+   "lane_offset_m": 0.1764142241401055,
+   "jam": false,
+   "crash_details": {
+    "kind": "sideswipe",
+    "waiting": false,
+    "our_kmh": 7,
+    "their_kmh": 23,
+    "angle": -20,
+    "ahead": -0.5,
+    "left": 2.5,
+    "length": 4.3,
+    "node": "5O2_3_",
+    "before": [
+     [
+      3.4,
+      "curve"
+     ],
+     [
+      3.6,
+      "curve"
+     ],
+     [
+      3.8,
+      "curve"
+     ],
+     [
+      4.0,
+      "leader"
+     ],
+     [
+      4.5,
+      "leader"
+     ],
+     [
+      5.1,
+      "predicted"
+     ]
+    ]
+   },
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": true,
+   "out_of_road": false,
+   "max_step": false
+  },
+  {
+   "scenario": "long",
+   "seed": 1147,
+   "seconds": 175.5,
+   "speed_kmh": 10.525511665884329,
+   "route": 0.8283707572773206,
+   "hard_brakes": 1,
+   "closest_m": 1.1882442468288947,
+   "close_calls": 0,
+   "lane_offset_m": 0.1901836514666187,
+   "jam": true,
+   "crash_details": null,
+   "hit_while_waiting": false,
+   "arrive_dest": false,
+   "crash": false,
+   "out_of_road": false,
+   "max_step": false
+  }
+ ]
+}
